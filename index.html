@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NYC Tolls: The $9 Million Day, Checked — Ground Truth</title>
+<meta name="description" content="A viral video says New York's tolls took in $9.02 million on December 8, 2026. We checked it against the MTA's own filings — then followed a full year of toll money to where it actually goes.">
+<style>
+  :root { --bg:#0e1116; --card:#161b22; --line:#2a313b; --text:#e8edf2; --muted:#9aa7b4; --accent:#f2b822; --accent2:#4da3ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:Georgia,'Times New Roman',serif; line-height:1.6; }
+  .wrap { max-width:880px; margin:0 auto; padding:32px 20px 64px; }
+  header { border-bottom:3px solid var(--accent); padding-bottom:18px; margin-bottom:8px; }
+  .kicker { font-family:Helvetica,Arial,sans-serif; letter-spacing:.18em; text-transform:uppercase; font-size:12px; color:var(--accent); margin:0 0 8px; }
+  h1 { font-size:34px; line-height:1.2; margin:0 0 10px; }
+  .sub { color:var(--muted); font-size:17px; margin:0; }
+  .credit { font-family:Helvetica,Arial,sans-serif; font-size:13px; color:var(--muted); margin-top:12px; }
+  h2 { font-size:24px; margin:38px 0 10px; border-left:4px solid var(--accent); padding-left:12px; }
+  h3 { font-size:19px; margin:24px 0 6px; }
+  p { margin:10px 0; }
+  .video-slot { background:var(--card); border:1px dashed var(--line); border-radius:10px; padding:22px; text-align:center; color:var(--muted); font-family:Helvetica,Arial,sans-serif; font-size:14px; margin:22px 0 6px; }
+  table { width:100%; border-collapse:collapse; margin:14px 0; font-family:Helvetica,Arial,sans-serif; font-size:15px; }
+  th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; }
+  th { background:var(--card); color:var(--text); }
+  td.num, th.num { text-align:right; }
+  .big { display:flex; flex-wrap:wrap; gap:14px; margin:18px 0; }
+  .stat { flex:1 1 200px; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; }
+  .stat .n { font-size:30px; font-weight:bold; color:var(--accent); display:block; line-height:1.15; }
+  .stat .l { font-family:Helvetica,Arial,sans-serif; font-size:13px; color:var(--muted); }
+  .callout { background:var(--card); border:1px solid var(--line); border-left:4px solid var(--accent2); border-radius:8px; padding:14px 18px; margin:18px 0; }
+  .note { font-size:14.5px; color:var(--muted); }
+  .ok { color:#3fb96f; font-weight:bold; }
+  .cant { color:var(--accent); font-weight:bold; }
+  ul { margin:8px 0 8px 20px; padding:0; }
+  li { margin:4px 0; }
+  footer { border-top:1px solid var(--line); margin-top:44px; padding-top:16px; font-family:Helvetica,Arial,sans-serif; font-size:13px; color:var(--muted); }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="kicker">Ground Truth · The Federal &amp; State Record</p>
+  <h1>NYC Tolls: The $9 Million Day, Checked — and Where the Money Actually Goes</h1>
+  <p class="sub">A viral visualization says New York's tolls took in $9.02 million on Tuesday, December 8, 2026. We checked every figure against the MTA's own filings and the state's open data — then followed a full year of toll money through the books to where it lands.</p>
+  <p class="credit">A Bryan Lee (AFnuke) / AI collaboration · Built December 29, 2026</p>
+</header>
+
+<div class="video-slot">Explainer video — in production. It will be embedded here when it posts.</div>
+
+<h2>1. The verdict</h2>
+<p>First, a fact that shapes everything else: <strong>no MTA filing reports revenue for a single day.</strong> The state publishes every <em>crossing</em> — by the hour, by facility, by vehicle class — but it reports the <em>money</em> only by the month. So a daily dollar figure can only be derived: crossings × the toll schedule in force. We re-derived December 8, 2026 from the MTA's own crossings dataset (941,008 crossings that day) priced at the Triborough Bridge and Tunnel Authority schedule effective January 4, 2026. Bridges &amp; Tunnels alone bills <strong>$8,118,132</strong> on that basis — before the congestion zone is counted at all.</p>
+
+<table>
+  <tr><th>Viral claim (Dec 8, 2026)</th><th>What the record supports</th><th>Mark</th></tr>
+  <tr><td>Day total: <strong>$9.02M</strong></td><td>Implies Bridges &amp; Tunnels took $7.43M; the derivation at in-force rates gives $8.12M — the claim runs ~8–11% low. No filing could confirm any exact daily total.</td><td class="cant">CAN'T BE RE-DERIVED</td></tr>
+  <tr><td>Verrazzano-Narrows: <strong>$1.86M</strong>, #1</td><td>Derived band $1.79M–$2.05M depending on schedule and Staten Island resident rebates; the claim sits at the low end. Rank #1 confirmed by the audited annual table.</td><td class="cant">EXACT FIGURE UNPROVABLE · <span class="ok">RANK VERIFIED</span></td></tr>
+  <tr><td>RFK Bridge: <strong>$1.59M</strong>, #2</td><td>Derived $1.74M at 2026 rates; $1.62M at the superseded 2025 rates — within ~2% on the old schedule.</td><td class="cant">EXACT FIGURE UNPROVABLE · <span class="ok">RANK VERIFIED</span></td></tr>
+  <tr><td>Congestion Relief Zone: <strong>$1.59M</strong></td><td>No daily congestion-zone revenue is published. The figure matches the MTA's published average daily <em>net</em> ($1.56M) almost exactly — but sits ~18% below average daily <em>gross</em> ($1.94M). The video never says which.</td><td class="cant">CAN'T BE RE-DERIVED</td></tr>
+  <tr><td>Whitestone: <strong>$1.17M</strong> · Throgs Neck: <strong>$1.15M</strong></td><td>Derived $1.30M / $1.29M at in-force rates — both claims run low. Top-five membership and their order that day check out.</td><td class="cant">EXACT FIGURES UNPROVABLE · <span class="ok">ORDER VERIFIED</span></td></tr>
+  <tr><td><strong>$6.06M by 4:30 PM</strong> (67.2% of the day)</td><td>Derived cumulative crossings value through 4:30 PM: 68.6% of the day — within about a point and a half.</td><td class="ok">VERIFIED IN SHAPE</td></tr>
+</table>
+<p><strong>Bottom line:</strong> the video's story is right — the ranking, the shape of the day, and the ~$9 million scale all check out against the government's own data. Its exact dollars cannot be re-derived from any official filing, and a straightforward crossings-times-rates derivation lands <em>higher</em> than the video on every facility — closest if the day is priced at the old pre-2026 toll schedule, which was no longer in force. "$9.02 million" is stated more precisely than the public record allows anyone to state it.</p>
+
+<h2>2. The real numbers</h2>
+<p>What the filings do say, by the year:</p>
+<div class="big">
+  <div class="stat"><span class="n">$2,572.3M</span><span class="l">Bridges &amp; Tunnels toll revenue, FY2024 — on a record 337.2 million crossings</span></div>
+  <div class="stat"><span class="n">$2,562.6M</span><span class="l">FY2025 — down 0.4% despite record traffic; the MTA blames its own billing-system conversion</span></div>
+  <div class="stat"><span class="n">$2,494.8M</span><span class="l">January–November 2026 (December not yet reported)</span></div>
+</div>
+
+<h3>Revenue by facility, FY2024 (audited)</h3>
+<table>
+  <tr><th>Facility</th><th class="num">Toll revenue</th><th class="num">Average per day</th></tr>
+  <tr><td>Verrazzano-Narrows Bridge</td><td class="num">$602.4M</td><td class="num">$1.65M</td></tr>
+  <tr><td>Robert F. Kennedy Bridge</td><td class="num">$564.7M</td><td class="num">$1.54M</td></tr>
+  <tr><td>Throgs Neck Bridge</td><td class="num">$429.8M</td><td class="num">$1.17M</td></tr>
+  <tr><td>Bronx-Whitestone Bridge</td><td class="num">$420.9M</td><td class="num">$1.15M</td></tr>
+  <tr><td>Queens Midtown Tunnel</td><td class="num">$237.7M</td><td class="num">$0.65M</td></tr>
+  <tr><td>Hugh L. Carey Tunnel</td><td class="num">$164.9M</td><td class="num">$0.45M</td></tr>
+  <tr><td>Henry Hudson Bridge</td><td class="num">$107.0M</td><td class="num">$0.29M</td></tr>
+  <tr><td>Cross Bay Veterans Memorial Bridge</td><td class="num">$22.5M</td><td class="num">$0.06M</td></tr>
+  <tr><td>Marine Parkway–Gil Hodges Bridge</td><td class="num">$22.3M</td><td class="num">$0.06M</td></tr>
+  <tr><td><strong>Total</strong></td><td class="num"><strong>$2,572.3M</strong></td><td class="num"><strong>$7.03M</strong></td></tr>
+</table>
+<p class="note">One place the viral video and the annual record part ways, honestly noted: across the year, truck-heavy Throgs Neck out-earns Whitestone; on December 8 specifically, the derivation flips them by about $10,000 — and the video has that daily order right. The two smallest bridges together are 1.7% of system revenue; the Henry Hudson — cars only, $3.42 a crossing — quietly grosses nearly five times the two of them combined.</p>
+
+<h2>3. One day in the record — December 8, 2026</h2>
+<p>The state counted <strong>941,008 crossings</strong> that Tuesday: 809,953 by E-ZPass and 131,055 by Tolls by Mail, on the dataset's preliminary payment split. The Verrazzano carried 225,124 of them; the RFK, 193,562 across its two plazas. Priced crossing-by-crossing at the January 4, 2026 schedule, the nine facilities bill <strong>$8.12 million</strong> in gross tolls — and the congestion zone's 507,442 entries that day come on top of that (entries are not charges; a car pays the zone toll once a day). By 4:30 PM, 68.6% of the day's value had crossed — the viral video's curve, confirmed.</p>
+
+<h2>4. Follow the money</h2>
+<p>The tolls are, by law, a transit subsidy. Here is one year of them, end to end — FY2024, from the authority's Schedule of Operating Surplus, its calculation verified under agreed-upon procedures by Deloitte &amp; Touche:</p>
+<table>
+  <tr><th>Step</th><th class="num">FY2024</th></tr>
+  <tr><td>Operating revenues</td><td class="num">$2,610.5M</td></tr>
+  <tr><td>− Operating expenses (running the crossings)</td><td class="num">−$512.9M</td></tr>
+  <tr><td>= Net operating revenue</td><td class="num">$2,097.6M</td></tr>
+  <tr><td>− Debt service on the bonds the tolls back</td><td class="num">−$677.2M</td></tr>
+  <tr><td>= <strong>Surplus transferred to the MTA and NYC Transit</strong></td><td class="num"><strong>$1,423.4M</strong></td></tr>
+</table>
+<p>About <strong>55 cents of every toll dollar</strong> ends up running subways and buses, transferred under Public Authorities Law §1219-a. Behind the system stands roughly <strong>$9.1 billion</strong> of senior toll-backed bonds (plus $225M subordinate and $500M of congestion-program notes); in 2024 net revenues covered total debt service <strong>3.11 times</strong> over. The toll booth is the subway's second farebox.</p>
+
+<h2>5. The congestion fund</h2>
+<p>The Congestion Relief Zone — Manhattan below 60th Street, tolled since January 5, 2025 — is the newest river of money in the system:</p>
+<ul>
+  <li><strong>$713.1 million</strong> in toll revenue in 2025; <strong>$562.0 million net</strong>, against a $500 million projection</li>
+  <li><strong>$663.5 million</strong> more from January through November 2026 — a run-rate of about $60 million a month</li>
+  <li><strong>≈$1.38 billion</strong> in toll revenue since launch</li>
+  <li>By law the net must support <strong>$15 billion</strong> of MTA capital projects; more than <strong>$6 billion</strong> of congestion-funded work was already in construction by January 1, 2026 — Second Avenue Subway Phase 2, signal upgrades, accessible stations</li>
+  <li>Running the zone is not free: $138.1 million of operating expenses in 2025, about 19% of its revenue</li>
+</ul>
+
+<h2>6. The leak</h2>
+<p>Every figure below comes from the authority's own panel or the State Comptroller — the leakage is documented, not alleged:</p>
+<ul>
+  <li><strong>$46 million</strong> in bridge and tunnel tolls went uncollected in 2022 alone (MTA Blue-Ribbon Panel on Fare and Toll Evasion)</li>
+  <li><strong>At least $56 million</strong> was never even billed: from September 2019 to June 2021 the authority could not bill some 6 million crossings for lack of motorists' addresses — $33.9 million of it from missing agreements with other states' DMVs (State Comptroller)</li>
+  <li><strong>$11.3 million</strong> written off or uncollected in the cashless-tolling transition, plus <strong>more than $72 million</strong> in unpaid Henry Hudson Bridge fees from 2013–2015 — fees the authority conceded were routinely waived by up to 90% when the toll itself was paid (Comptroller audits 2016-S-64 and 2019-F-1)</li>
+  <li>The headline revenue figures are booked <em>net</em> of bad debt: the $2,572.3 million for 2024 is what survived collection, not what was billed</li>
+</ul>
+
+<div class="callout">
+  <h3 style="margin-top:0">Scope, stated plainly</h3>
+  <p style="margin-bottom:0">This page covers the MTA's Bridges &amp; Tunnels (the Triborough Bridge and Tunnel Authority) plus the Congestion Relief Zone. It does not cover the Port Authority's crossings — the George Washington Bridge, the Lincoln and Holland Tunnels, the Staten Island bridges — a separate system that took in another <strong>$2,015.9 million</strong> in 2024, nor the New York State Thruway. New York's full toll picture is bigger than any single system's books.</p>
+</div>
+
+<h2>7. Method &amp; sources</h2>
+<p>Crossings: MTA Bridges and Tunnels Hourly Crossings dataset (data.ny.gov, ID <em>ebfx-2m7v</em>); December 8, 2026 extract pulled December 29, 2026 (4,983 hourly rows; three independent aggregations of the day all foot to 941,008). Congestion-zone entries: dataset <em>t6yz-b64h</em>. Revenue and operations: MTA Statement of Operations dataset (<em>yg77-3tkj</em>); MTA Annual Disclosure Statement Supplement (July 11, 2025) and Update (February 25, 2026); TBTA Audited Financial Statements FY2025; TBTA Schedule of Operating Surplus 2024 with its February 24, 2025 staff summary; MTA Bridges and Tunnels, <em>Congestion Relief Zone Tolling: First Evaluation Report</em> (January 2026). Toll schedule: TBTA Crossing Charges effective January 4, 2026, verified against MTA's published 2026 rates. Leakage: MTA Blue-Ribbon Panel Report (2023); NYS Comptroller audits 2016-S-64 and 2019-F-1 and the Comptroller's October 2021 letter. Port Authority figure: its 2024 Annual Financial Statements.</p>
+<p><strong>Caveats, printed on purpose:</strong> the crossings dataset labels its payment-method field <em>preliminary</em>; mid-tier E-ZPass charges are not broken out separately, which understates a derivation; Staten Island and Rockaway resident rebates cannot be separated in the dataset, which overstates one — the two biases partly offset. Any derived figure is <em>gross billed</em>, before bad debt. The viral creator's own method is not published, so the reason for the gap between their dollars and the derivation is inference, and is labeled as such wherever this page relies on it.</p>
+
+<footer>
+  <p>Ground Truth — Bryan Lee (AFnuke) / AI collaboration. Figures on this page come from MTA/TBTA filings, MTA open data on data.ny.gov, New York State Comptroller audits, and Port Authority financial statements, each named where used. Derived figures are labeled with their method; where the record cannot settle a number, the page says so.</p>
+</footer>
+
+</div>
+</body>
+</html>
